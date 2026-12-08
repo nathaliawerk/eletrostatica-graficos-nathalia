@@ -1,4 +1,5 @@
 Scripts em Python para gerar gráficos do relatório de Eletrostática.
+
 Autor: Nathalia de Werk - Introducao a Ciencia da Computacao
 
 ## Observação sobre os arquivos
