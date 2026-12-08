@@ -1,0 +1,74 @@
+\documentclass[12pt, a4paper]{article} % opções da classe: fonte e papel
+
+\usepackage[brazilian]{babel}      % carrega um pacote 
+\usepackage[T1]{fontenc}           % opções do pacote
+\usepackage[utf8]{inputenc}        % codificação da entrada (.tex) e saída (PDF)
+\usepackage[margin=2.5cm]{geometry} % margens e tamanho da página
+\usepackage{amsmath, amssymb}       % matematica
+\usepackage{graphicx}               % incluir imagens ou pdf externos
+\usepackage{indentfirst}            % mantem os paragrafos com recuo
+\usepackage{float}
+
+\title{Estudo da Força e do Campo Elétrico}
+\author{Nathalia de Werk}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Este relatório foi desenvolvido para a disciplina de Introdução à Ciência da Computação, com o objetivo de estudar a força elétrica e o campo elétrico por meio de cálculos e gráficos gerados em Python.
+\end{abstract}
+
+\section{Introdução}
+Este relatório apresenta o estudo da força elétrica entre cargas puntiformes e o campo elétrico produzido por uma carga. Para analisar o comportamento dessas grandezas em função da distância, foram desenvolvidos scripts em Python que realizam os cálculos e geram gráficos utilizando a biblioteca Matplotlib.
+
+\section{Fundamentação teórica}
+
+A força elétrica entre duas cargas puntiformes é descrita pela Lei de Coulomb, expressa por:
+
+\begin{equation}
+    F = k \frac{|q_1 q_2|}{r^2}
+\end{equation}
+
+O campo elétrico produzido por uma carga puntiforme é calculado por:
+
+\begin{equation}
+    E = k \frac{|Q|}{r^2}
+\end{equation}
+ 
+\section{Resultados}
+
+\subsection{Força elétrica}
+
+A Figura~\ref{fig:forca} apresenta o gráfico da força elétrica em função da distância entre as cargas. 
+
+Observa-se que o módulo da força elétrica diminui à medida que a distância entre as cargas aumenta, conforme a relação estabelecida pela Lei de Coulomb.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{forca_coulomb.png}
+    \caption{Força elétrica em função da distância.}
+    \label{fig:forca}
+\end{figure}
+
+\subsection{Campo elétrico}
+
+A Figura~\ref{fig:campo} apresenta o gráfico do campo elétrico em função da distância em relação à carga geradora. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{campo_eletrico.png}
+    \caption{Campo elétrico em função da distância.}
+    \label{fig:campo}
+\end{figure}
+
+Assim como ocorre com a força elétrica, o módulo do campo elétrico diminui com o aumento da distância em relação à carga geradora.
+
+\section{Conclusão}
+
+A realização deste estudo permitiu observar o comportamento da força elétrica e do campo elétrico em função da distância. Os gráficos demonstram que ambas as grandezas diminuem conforme a distância aumenta, seguindo uma relação inversamente proporcional ao quadrado da distância.
+
+Além disso, a utilização de Python e da biblioteca Matplotlib possibilitou realizar os cálculos e representar graficamente os resultados, facilitando a análise dos fenômenos estudados.
+
+\end{document}
